@@ -5,7 +5,7 @@ import requests
 
 API = os.getenv("API_URL", "http://127.0.0.1:8000")
 
-
+#  
 def predict(tenure, monthly, total, contract):
     if tenure is None or int(tenure) != tenure:
         return "Enter tenure as a whole number of months."
