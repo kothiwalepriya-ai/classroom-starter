@@ -1,0 +1,2 @@
+# Install torch separately using the CPU instructions in README.md.
+transformers==4.53.3
